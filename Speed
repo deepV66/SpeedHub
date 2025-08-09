@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/WurzoHub/WurzoHub/refs/heads/main/Wurzo"))()
